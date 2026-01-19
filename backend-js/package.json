@@ -1,0 +1,33 @@
+{
+  "name": "emergencynet-backend",
+  "version": "1.0.0",
+  "description": "EmergencyNet P2P emergency communication backend",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node src/index.js"
+  },
+  "dependencies": {
+    "@chainsafe/libp2p-gossipsub": "^14.1.0",
+    "@chainsafe/libp2p-noise": "^16.0.0",
+    "@chainsafe/libp2p-yamux": "^7.0.1",
+    "@libp2p/identify": "^3.0.8",
+    "@libp2p/mdns": "^11.0.12",
+    "@libp2p/tcp": "^10.0.12",
+    "commander": "^12.1.0",
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "libp2p": "^2.4.2"
+  },
+  "keywords": [
+    "p2p",
+    "libp2p",
+    "disaster",
+    "emergency",
+    "communication",
+    "offline"
+  ],
+  "author": "Abhinav Jha",
+  "license": "MIT"
+}

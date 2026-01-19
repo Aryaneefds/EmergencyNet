@@ -1,0 +1,12 @@
+# Node
+node_modules/
+dist/
+backend-js/src/logs.txt
+
+# IDEs
+*.log
+.vscode/
+.idea/
+
+# Env files
+**/.env
